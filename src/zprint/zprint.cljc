@@ -9098,7 +9098,7 @@
         r-str ""
         ; Error to debug zpst
         _ (when (:dbg-bug? options)
-            #?(:clj (+ "a" "b")
+            #?(:clj (throw (Exception. "dbg-bug? enabled"))
                :cljs nil))
         indent (count l-str)
         ; we may want to color this based on something other than
